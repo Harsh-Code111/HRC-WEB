@@ -1,4 +1,4 @@
-# Harsha HR Services Website
+# HRCWEB - HR Services
 
 ## Professional HR Operations & Shared Services Website
 
@@ -21,7 +21,7 @@ A modern, responsive website for HR professional services featuring employee sup
 ### 🏢 Key Sections
 - **Hero Section**: Eye-catching introduction with call-to-action buttons
 - **About**: Professional background and core competencies
-- **Services**: 6 comprehensive HR services with detailed descriptions
+- **Services**: Good comprehensive HR services with detailed descriptions
 - **Skills**: Categorized skills with proficiency levels
 - **Testimonials**: Client reviews and feedback
 - **Contact**: Multiple contact methods and contact form
